@@ -1,0 +1,10 @@
+const projectTitles = document.querySelectorAll('.project-item .title');
+projectTitles.forEach(title => {
+  title.addEventListener('click', () => {
+    const details = title.nextElementSibling;
+    details.style.display = details.style.display === 'block' ? 'none' : 'block';
+  });
+});
+
+// Dynamic year in footer
+document.getElementById('year').textContent = new Date().getFullYear();
